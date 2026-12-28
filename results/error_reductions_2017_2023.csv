@@ -1,0 +1,5 @@
+Site,RF_RMSE_red_%,RF_MAE_red_%,XGB_RMSE_red_%,XGB_MAE_red_%,CatBoost_RMSE_red_%,CatBoost_MAE_red_%
+Ibadan,38.64,43.55,40.98,46.49,42.29,47.65
+Kaduna,21.12,16.79,25.01,21.1,27.45,23.49
+Port_Harcourt,24.96,25.32,28.03,28.02,29.23,29.42
+Sokoto,32.47,30.91,35.26,34.1,36.22,34.24
