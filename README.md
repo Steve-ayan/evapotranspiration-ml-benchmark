@@ -1,17 +1,7 @@
-﻿# Evapotranspiration ML Benchmark (1990-2023)
-
-Chronological benchmark comparing **Random Forest**, **XGBoost**, and **CatBoost** against FAO-56 Penman-Monteith (ET0) and Hargreaves-Samani across four Nigerian agro-ecological zones (**Ibadan**, **Kaduna**, **Port Harcourt**, and **Sokoto**) from **1990 to 2023**.
-
-## Project Structure
-- download_data.py and process_data.py: Raw climate ingestion, missing-value handling, and ET0 target/baseline calculation (ET0_PM and ET0_HS).
-- src/train_models.py: Chronological split (1990-2016 train, 2017-2023 test) across Temp_Only, Temp_Rad, and Full_Sensors feature sets.
-- src/metrics.py: Evaluation metrics (RMSE, MAE, R2).
-- src/evaluate_results.py: Summary tables by site, feature set, and algorithm.
-- src/generate_plots.py: Benchmark figures saved under reports/figures/.
-- models/chronological_benchmark_results.csv: Saved chronological benchmark results.
-
-## Usage (PowerShell)
-& "C:\Users\USER\anaconda3\python.exe" process_data.py
-& "C:\Users\USER\anaconda3\python.exe" -m src.train_models
-& "C:\Users\USER\anaconda3\python.exe" -m src.evaluate_results
-& "C:\Users\USER\anaconda3\python.exe" -m src.generate_plots
+### Benchmark Summary (2017–2023 Test Set)
+- **Best Local Model:** CatBoost achieved the lowest RMSE and MAE and highest R² across all four sites:
+  - Ibadan: RMSE=0.396, MAE=0.295, R²=0.607
+  - Kaduna: RMSE=0.698, MAE=0.503, R²=0.795
+  - Port Harcourt: RMSE=0.675, MAE=0.527, R²=0.427
+  - Sokoto: RMSE=0.842, MAE=0.643, R²=0.760
+- **Cross-Regional Transfer:** Local training outperforms cross-site transfer, with sharp drops when transferring between contrasting climate regimes (such as Sokoto to Ibadan, R²=-6.09).
