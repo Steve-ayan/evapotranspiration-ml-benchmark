@@ -33,5 +33,5 @@ Model performance was evaluated using Root Mean Squared Error (RMSE), Mean Absol
 
 #### Recommendations
 * **Use local or climate-matched training:** Do not deploy a temperature-only $ET_0$ model trained in one agro-ecological zone directly in a sharply different zone without retraining on local historical data.
-* **Incorporate additional sensors where available:** When solar radiation, wind speed, or humidity records exist, adding them to the feature set should further reduce error—particularly in humid coastal zones like Port Harcourt.
+* **Incorporate additional sensors where available:** When solar radiation, wind speed, or humidity records exist, adding them to the feature set should further reduce error particularly in humid coastal zones like Port Harcourt.
 * **Validate against ground stations:** Before using these models for operational irrigation scheduling, future work should validate the predictions against measured lysimeter or ground-based meteorological station records.
